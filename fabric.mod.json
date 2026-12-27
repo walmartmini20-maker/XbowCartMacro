@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "xbowcart",
+  "version": "1.0.0",
+  "name": "Xbow Cart Macro",
+  "description": "One key: rail, TNT cart, fire, crossbow shot.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.xbowcart.XbowCart"] },
+  "depends": { "minecraft": "~26.4", "fabricloader": ">=0.20.1", "fabric-api": "*", "java": ">=25" }
+}
